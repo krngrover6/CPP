@@ -1,0 +1,12 @@
+# Ignore compiled binaries (no extension files)
+Basics/*
+OOPS/*
+STL/*
+Functions and Pointers/*
+Data Structures/*
+Algorithms/*
+Dynamic Programming/*
+Extras/*
+
+# Only track .cpp files
+!**/*.cpp
