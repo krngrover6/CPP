@@ -16,6 +16,12 @@ int main()
     cout << "The value of p1 is: " << p1 << endl; //Address of num1
     cout << &p1 << endl; //Address of p1
 
+    cout << *p1 << endl; //Value of num1
+    // *p1 is called dereferencing operator, 
+    //it gives the value at the address stored in p1. 
+    //In this case, it gives the value of num1.
+
+    
     //Note  - The type of pointer should be same as the type of variable it is pointing to. For example, if we have a variable of type int, then the pointer should be of type int*.
     return 0;
 
