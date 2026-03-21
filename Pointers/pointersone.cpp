@@ -15,6 +15,8 @@ int main()
     int *p2 = &num2; //Pointer to num2
     cout << "The value of p1 is: " << p1 << endl; //Address of num1
     cout << &p1 << endl; //Address of p1
+
+    //Note  - The type of pointer should be same as the type of variable it is pointing to. For example, if we have a variable of type int, then the pointer should be of type int*.
     return 0;
 
 
