@@ -16,7 +16,7 @@ int main()
     cout << "The value of p1 is: " << p1 << endl; //Address of num1
     cout << &p1 << endl; //Address of p1
 
-    cout << *p1 << endl; //Value of num1
+    cout << "Value at the address stored in p1: " << *p1 << endl; //Value of num1
     // *p1 is called dereferencing operator, 
     //it gives the value at the address stored in p1. 
     //In this case, it gives the value of num1.
