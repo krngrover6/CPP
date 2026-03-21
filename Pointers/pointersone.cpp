@@ -3,8 +3,8 @@ using namespace std;
 
 int main()
 {
-    int num =5;
-
+    int num;
+    cin >> num;
     cout << "The value of num is: " << num << endl;
     cout << "The address of num is: " << &num << endl;
     return 0;
